@@ -1,0 +1,425 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+header {
+  background: #fff;
+  padding: 15px 50px;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+}
+
+.navbar {
+  background-color: #ccc;
+  margin: 10px 50px;
+  padding: 20px 0px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 35px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+}
+
+.search-contact {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.search-contact input {
+  padding: 7px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-btn {
+  border: 1px solid black;
+  padding: 8px 15px;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  margin: 0px 100px;
+  justify-content: space-between;
+  align-items: center;
+  background: #fbd9b5; /* peach background */
+  padding: 50px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.welcome {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.hero-text h1 {
+  font-size: 90px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.description {
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #333;
+}
+
+.email-box {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 30px;
+  overflow: hidden;
+  width: fit-content;
+}
+
+.email-box input {
+  border: none;
+  padding: 12px 15px;
+  outline: none;
+}
+
+.quote-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+/* Hero Image */
+.hero-image img {
+  max-width: 700px;
+  border-radius: 10px;
+}
+
+/* Features Section */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px 10%;
+  text-align: center;
+}
+
+.feature-item {
+  max-width: 250px;
+}
+
+.feature-item .icon {
+  font-size: 28px;
+  color: green;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.feature-item h3 {
+  margin-bottom: 10px;
+}
+
+/* Center Line */
+.line{
+  margin: 30px;
+}
+
+/* Projects Section */
+.projects {
+  padding: 40px 10%;
+}
+
+.projects h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+  background-color: #ccc;
+  padding: 20px;
+}
+
+.project-cards {
+  display: flex;
+  margin: 60px;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  overflow: hidden;
+  width: 300px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.rating {
+  font-size: 14px;
+  color: #f39c12;
+}
+
+.rating span {
+  color: black;
+  margin-left: 5px;
+  font-weight: bold;
+}
+
+.line{
+  text-align: center;
+  font-size: 30px;
+}
+
+/* Transfer Section */
+.transfer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 10%;
+  gap: 40px;
+}
+
+.transfer-text {
+  flex: 1;
+}
+
+.transfer-text h2 {
+  font-size: 36px;
+  margin-bottom: 25px;
+}
+
+.transfer-text p{
+  margin-bottom: 20px;
+}
+
+.transfer-text h4 {
+  margin-bottom: 55px;
+  color: #444;
+  font-weight: 20px;
+  margin-bottom: 20px;
+}
+
+.transfer-text .transfer-buttons {
+  margin-bottom: 70px;
+  margin-top: 0px';
+}
+
+.transfer-buttons .btn {
+  background: black;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.transfer-buttons .btn-outline {
+  background: white;
+  border: 1px solid black;
+  padding: 10px 18px;
+  cursor: pointer;
+}
+
+.stats {
+  display: flex;
+  gap: 25px;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.stats .w1{
+  color: orange;
+  font-size: 35px;
+}
+
+.stats .w2{
+  color: green;
+  font-size: 35px;
+}
+
+.stats .w3{
+  color: brown;
+  font-size: 35px;
+}
+
+.stats strong {
+  font-size: 30px;
+}
+
+.transfer-img img {
+  max-width: 550px;
+  border-radius: 10px;
+}
+
+/* Newsletter Section */
+.newsletter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fbd9b5;
+  padding: 50px 10%;
+  gap: 40px;
+}
+
+.newsletter-text {
+  flex: 1;
+}
+
+.newsletter-text h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.newsletter h4{
+  margin-bottom: 20px;
+}
+
+.newsletter-text p {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.newsletter-img img {
+  max-width: 350px;
+}
+
+.newsletter .email-box {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 30px;
+  overflow: hidden;
+  width: fit-content;
+}
+
+.newsletter .email-box input {
+  border: none;
+  padding: 12px 15px;
+  outline: none;
+}
+
+.newsletter .email-box .quote-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 40px 10%;
+  background: #fff;
+  margin-top: 40px;
+}
+
+footer h2 {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+footer .highlight {
+  color: orange;
+}
+
+footer p {
+  color: #555;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+footer .copyright {
+  font-size: 13px;
+  color: #777;
+  margin-top: 10px;
+}
+
+footer .credit .a1{
+  font-weight: bold;
+  color: #f39c12;
+}
+
+footer .credit{
+  font-size: 20px;
+  margin: 20px 0;
+}
+
+/* Button Hover */
+button:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
+
+/* Card Hover */
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.socials {
+  display: flex;
+  justify-content: center;  /* center horizontally */
+  gap: 15px;                /* space between icons */
+  margin-top: 20px;
+}
+
+.socials a {
+  font-size: 40px;
+  color: #000;       /* black icons */
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: orange;     /* hover effect */
+  transform: scale(1.2);
+}
